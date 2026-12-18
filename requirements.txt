@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+Pillow>=10.0
+transformers>=4.45
+torch>=2.2
+safetensors>=0.4
